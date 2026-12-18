@@ -65,16 +65,14 @@ MPM
 Complex Assembled Structure
 =============================
 
-------------------------------
-Assembly and Modal Analysis
-------------------------------
+--------------------------
+Mutibody Dynamics
+--------------------------
 
-.. image:: fig/modal_mpc.gif
+.. image:: fig/2dof.png
    :width: 50%
    :alt: alternate text
    :align: center
-
-|
 
 .. image:: fig/truss_2d.png
    :width: 100%
@@ -83,30 +81,6 @@ Assembly and Modal Analysis
 
 .. image:: fig/truss_3d.png
    :width: 100%
-   :alt: alternate text
-   :align: center
-
----------------------------------------------------------
-Prestress Induced by Electrodynamic and Thermal Effects
----------------------------------------------------------
-
-To run the example: ::
-
-  cd FENGSim/starter/multix/
-  ./run
-  paraview data/vtk/magnetostatics_nonlinear_domain.vtk
-
-.. image:: fig/static_mag.png
-   :width: 50%
-   :alt: alternate text
-   :align: center
-
---------------------------
-Mutibody
---------------------------
-
-.. image:: fig/2dof.png
-   :width: 50%
    :alt: alternate text
    :align: center
 	   
@@ -128,7 +102,31 @@ Reinforcement Learning
    :width: 100%
    :alt: alternate text
    :align: center
-	   
+
+------------------------------
+Assembly and Modal Analysis
+------------------------------
+
+.. image:: fig/modal_mpc.gif
+   :width: 50%
+   :alt: alternate text
+   :align: center
+
+---------------------------------------------------------
+Prestress Induced by Electrodynamic and Thermal Effects
+---------------------------------------------------------
+
+To run the example: ::
+
+  cd FENGSim/starter/multix/
+  ./run
+  paraview data/vtk/magnetostatics_nonlinear_domain.vtk
+
+.. image:: fig/static_mag.png
+   :width: 50%
+   :alt: alternate text
+   :align: center
+
 ==============================================================
 Multi-Phase, Multi-Component Thermo-Hydro-Mechanical Systems
 ==============================================================
