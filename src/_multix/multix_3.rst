@@ -77,12 +77,12 @@ Assembly and Modal Analysis
 |
 
 .. image:: fig/truss_2d.png
-   :width: 50%
+   :width: 100%
    :alt: alternate text
    :align: center
 
 .. image:: fig/truss_3d.png
-   :width: 50%
+   :width: 100%
    :alt: alternate text
    :align: center
 
