@@ -1,5 +1,5 @@
 ######################
-Omniverse
+Omniverse KIT
 ######################
 
 .. Hidden TOCs
