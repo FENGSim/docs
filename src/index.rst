@@ -48,6 +48,7 @@ Version:
    dl
    rl
    omniverse
+   ovstage
    isaac
    qt6
    julia
