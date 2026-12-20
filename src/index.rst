@@ -50,6 +50,7 @@ Version:
    omniverse
    ovstage
    ovrtx
+   ovui
    isaac
    qt6
    julia
