@@ -153,8 +153,8 @@ Multi-Component
 Imcompressible Navier-Stokes equations
 ------------------------------------------
 
-.. image:: fig/navierstokes.gif
-   :width: 50%
+.. image:: fig/Lshape.gif
+   :width: 80%
    :alt: alternate text
    :align: center
 
